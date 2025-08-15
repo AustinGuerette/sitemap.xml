@@ -104,6 +104,53 @@
       </tr>
     </tbody>
   </table>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  
+  <!-- SEO Meta Tags -->
+  <title>Gallery | Custom Branded Products Showcase</title>
+  <meta name="description" content="Explore our product gallery of custom branded apparel, gear, and office accessories.">
+  <meta name="robots" content="index,follow">
+
+  <link rel="stylesheet" href="/css/main.css">
+
+  <!-- Google Analytics -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+</head>
+<body>
+
+  <!-- Global Navigation -->
+  <nav class="global-nav" aria-label="Global Navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="gallery.html" aria-current="page">Gallery</a>
+  </nav>
+  <url>
+    <loc>https://AustinGuerette.github.io/index.html</loc>
+  </url>
+  <url>
+    <loc>https://AustinGuerette.github.io/about.html</loc>
+  </url>
+  <url>
+    <loc>https://AustinGuerette.github.io/contact.html</loc>
+  </url>
+  <url>
+    <loc>https://AustinGuerette.github.io/gallery.html</loc>
+  </url>
+
+</urlset>
 
 </body>
 </html>
