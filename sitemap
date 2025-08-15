@@ -1,0 +1,109 @@
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Product Gallery | Branded Company Gear & Merchandise</title>
+  <meta name="description" content="View our product gallery of custom branded merchandise including apparel, accessories, and tech.">
+
+  <link rel="stylesheet" href="/css/main.css">
+
+  <!-- Google Analytics (Bonus +2 pts) -->
+  <!-- Replace G-XXXXXXX with your actual ID -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXX');
+  </script>
+</head>
+<body>
+
+  <!-- Global Navigation -->
+  <nav class="global-nav" aria-label="Global Navigation">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+    <a href="gallery.html" aria-current="page">Gallery</a>
+  </nav>
+
+  <h1>Product Gallery</h1>
+  <p>Browse our featured items. Click a thumbnail to see the full-size image.</p>
+
+  <table class="gallery-table">
+    <caption>Click thumbnails to view larger images</caption>
+    <tbody>
+      <tr>
+        <td>
+          <a href="images/product-01.jpg" class="gallery-link">
+            <img src="images/product-01.jpg"
+                 alt="Men’s blue trail running shoe, side profile view"
+                 class="gallery-thumb">
+          </a>
+        </td>
+        <td>
+          <a href="images/product-02.jpg" class="gallery-link">
+            <img src="images/product-02.jpg"
+                 alt="Black ceramic coffee mug with white company logo"
+                 class="gallery-thumb">
+          </a>
+        </td>
+        <td>
+          <a href="images/product-03.jpg" class="gallery-link">
+            <img src="images/product-03.jpg"
+                 alt="Stainless steel water bottle with flip-top lid"
+                 class="gallery-thumb">
+          </a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="images/product-04.jpg" class="gallery-link">
+            <img src="images/product-04.jpg"
+                 alt="Olive green backpack with front storage pocket"
+                 class="gallery-thumb">
+          </a>
+        </td>
+        <td>
+          <a href="images/product-05.jpg" class="gallery-link">
+            <img src="images/product-05.jpg"
+                 alt="Wireless earbuds in open charging case"
+                 class="gallery-thumb">
+          </a>
+        </td>
+        <td>
+          <a href="images/product-06.jpg" class="gallery-link">
+            <img src="images/product-06.jpg"
+                 alt="Graphite smartwatch with silicone wristband"
+                 class="gallery-thumb">
+          </a>
+        </td>
+      </tr>
+      <tr>
+        <td>
+          <a href="images/product-07.jpg" class="gallery-link">
+            <img src="images/product-07.jpg"
+                 alt="Brown leather notebook with elastic strap closure"
+                 class="gallery-thumb">
+          </a>
+        </td>
+        <td>
+          <a href="images/product-08.jpg" class="gallery-link">
+            <img src="images/product-08.jpg"
+                 alt="Charcoal gray fleece hoodie with zipper front"
+                 class="gallery-thumb">
+          </a>
+        </td>
+        <td>
+          <a href="images/product-09.jpg" class="gallery-link">
+            <img src="images/product-09.jpg"
+                 alt="Silver ballpoint pen with textured grip"
+                 class="gallery-thumb">
+          </a>
+        </td>
+      </tr>
+    </tbody>
+  </table>
+
+</body>
+</html>
